@@ -1,5 +1,10 @@
 # Examples
 
+* [Commandline options](#Commandline-options)
+* [Compute approximate convergence factor of MGRIT V-cycle with FCF-relaxation](#Compute-approximate-convergence-factor-of-MGRIT-V-cycle-with-FCF-relaxation)
+  * [Sample complex plane](#Sample-complex-plane)
+  * [Sample real axis](#Sample-real-axis)
+
 ## Commandline options
 
 A list of commandline options is displayed when running:
